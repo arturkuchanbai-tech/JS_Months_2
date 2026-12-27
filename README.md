@@ -1,1 +1,1 @@
-# JS_Months_2
+# JS-Months-2-HW
